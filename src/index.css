@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #e7eaf2;
+  background: #0b1020;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  --surface: #111728;
+  --surface-raised: #151c2d;
+  --border: rgba(144, 158, 190, .12);
+  --border-strong: rgba(144, 158, 190, .2);
+  --muted: #8993a9;
+  --subtle: #5e6980;
+  --white: #f2f4fa;
+  --purple: #967cff;
+  --cyan: #40d9c2;
+  --green: #41d7a2;
+  --amber: #ffbd62;
+  --red: #ff7184;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 360px; min-height: 100vh; }
+button, input, select { font: inherit; }
+button { color: inherit; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #8e7bff; outline-offset: 2px; }
+::selection { color: #fff; background: rgba(142, 123, 255, .4); }
+#root { min-height: 100vh; }
